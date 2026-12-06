@@ -1,6 +1,7 @@
 # The Game Awards 2026
 
 Proyecto de desarrollo web realizado para 2.º de Administración de Sistemas Informáticos en Red (ASIR).
+Realizado por Pedro Moreno, Iván Rubio y Hernán Romero.
 
 ## Descripción
 
